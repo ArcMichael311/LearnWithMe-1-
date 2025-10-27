@@ -1,7 +1,7 @@
 package com.example.appdev.learnwithme.cambalg5.service;
 
 import com.example.appdev.learnwithme.cambalg5.entity.UserEntity;
-import com.example.appdev.learnwithme.cambalg5.repository.UserClass;
+import com.example.appdev.learnwithme.cambalg5.repository.UserRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -10,9 +10,9 @@ import java.util.Optional;
 @Service
 public class UserService {
 
-	private final UserClass userRepository;
+	private final UserRepository userRepository;
 
-	public UserService(UserClass userRepository) {
+	public UserService(UserRepository userRepository) {
 		this.userRepository = userRepository;
 	}
 
